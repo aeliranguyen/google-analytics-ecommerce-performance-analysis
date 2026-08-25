@@ -203,16 +203,18 @@ google-analytics-ecommerce-performance-analysis/
 │   ├── 09_conversion_funnel.sql
 │   └── 10_cumulative_revenue.sql
 │
-├── results/
-│   ├── 01_traffic_performance.csv
-│   ├── 02_traffic_source.csv
-│   ├── ...
-│   └── 10_cumulative_revenue.csv
-│
-└── images/
-    ├── 01_traffic_performance.png
-    ├── ...
-    └── 10_cumulative_revenue.png
+└── results/
+    ├── 01_traffic_performance.csv
+    ├── 02_traffic_source.csv
+    ├── 03_revenue_by_source.csv
+    ├── 04_conversion_by_source.csv
+    ├── 05_purchase_behavior.csv
+    ├── 06_transactions_per_user.csv
+    ├── 07_revenue_by_device.csv
+    ├── 08_product_affinity.csv
+    ├── 09_conversion_funnel.csv
+    └── 10_cumulative_revenue.csv
+
 ```
 
 # Project Takeaway
